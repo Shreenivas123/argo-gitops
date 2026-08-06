@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
       - name: demo-java
-        image: ${IMAGE_NAME}:${IMAGE_TAG}
+        image: sreenivas123435/demo-java:latest
         imagePullPolicy: Always
 
         ports:
